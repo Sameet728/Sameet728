@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <a href="https://sameet728.github.io/" target="_blank">
+  <a href="https://sameetpisal.online" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=Web&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/sameet728" target="_blank">
